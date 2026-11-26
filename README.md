@@ -6,8 +6,8 @@
 | Orden | Apellidos y Nombres | Número de Lista Oficial |
 | :--- | :--- | :---: |
 | 1 | **[CAMACHO CASTAÑO ANA MARIA]** | **7** |
-| 2 | [PULGARIN DUQUE CAROLINA] | [N°] |
-| 3 | [PULIDO ANGIE VANESSA] | [N°] |
+| 2 | [PULGARIN DUQUE CAROLINA] | [21] |
+| 3 | [PULIDO ANGIE VANESSA] | [22] |
 
 * **Valor de $N$ asignado al equipo:** `7`
 * **Porcentaje de recargo calculado ($N \times 2\%$):** `14%`
