@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "cliente": "Hotel Movich Pereira",
+    "formatoMusical": "Formato Full Band (12 músicos)",
+    "tipoEvento": "Cena Corporativa",
+    "fechaEvento": "2026-12-15 20:00",
+    "precioBase": 8000000,
+    "prioritario": true,
+    "porcentajeRecargo": 14,
+    "totalPagar": 9120000
+  },
+  {
+    "id": 2,
+    "cliente": "Restaurante El Mirador",
+    "formatoMusical": "Trío Acústico",
+    "tipoEvento": "Aniversario",
+    "fechaEvento": "2026-12-20 19:30",
+    "precioBase": 800000,
+    "prioritario": true,
+    "porcentajeRecargo": 14,
+    "totalPagar": 912000
+  },
+  {
+    "id": 3,
+    "cliente": "la Lucerna",
+    "formatoMusical": "Dúo Acústico",
+    "tipoEvento": "Fiesta Aniversario",
+    "fechaEvento": "2026-12-28 18:00",
+    "precioBase": 500000,
+    "prioritario": true,
+    "porcentajeRecargo": 14,
+    "totalPagar": 570000
+  }
+]
