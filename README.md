@@ -76,5 +76,5 @@ Al consultar un identificador que no existe en turnos.json, el servidor responde
 Response (404 Not Found):
 
 {
-  "error": "No se encontró ninguna reserva de evento con el ID 99."
+  "error": "No se encontró ninguna reserva de evento con el ID 7."
 }
