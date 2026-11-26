@@ -56,6 +56,12 @@
   "prioritario": false
 }
 
+Response (400 Bad Request):
+
+{
+  "error": "El campo precioBase debe ser un valor numérico mayor a cero."
+}
+
 
 ### Caso 3: Response (201 Created):
 {
@@ -70,11 +76,14 @@
   "totalPagar": 912000
 }
 
-Caso 4: Consulta de turno inexistente (GET /api/turnos/7 -> 404 Not Found)
+### Caso 4: Consulta de turno inexistente (GET /api/turnos/7 -> 404 Not Found)
 Al consultar un identificador que no existe en turnos.json, el servidor responde con estado 404.
+
+
 
 Response (404 Not Found):
 
 {
   "error": "No se encontró ninguna reserva de evento con el ID 7."
 }
+
